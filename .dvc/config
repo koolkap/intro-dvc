@@ -1,0 +1,4 @@
+[core]
+    remote = storage975135
+['remote "storage975135"']
+    url = azure://sample/sample_data
